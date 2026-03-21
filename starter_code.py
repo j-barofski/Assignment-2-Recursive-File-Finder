@@ -243,7 +243,6 @@ if __name__ == "__main__":
     ## 5. Determine how many files were corrupted by department (Finance, HR, and Sales)
     print("Total Infected Files (Creative):", len(find_infected_files("breach_data/Creative")))
     print("Total Infected Files (HR):", len(find_infected_files("breach_data/HR")))
-    print("Total Infected Files (Marketing):", len(find_infected_files("breach_data/Marketing")))
     print("Total Infected Files (Operations):", len(find_infected_files("breach_data/Operations")))
     print("Total Infected Files (Sales):", len(find_infected_files("breach_data/Sales")))
 
